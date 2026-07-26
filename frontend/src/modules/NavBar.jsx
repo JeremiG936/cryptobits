@@ -1,9 +1,12 @@
 import React from "react";
+import logo from "../assets/logo.png"
 
 const NavBar = () => {
     return (
         <nav className="container-fluid p-0">
-            <div>nav</div>
+            <div className="d-flex h-100">
+                <img src={logo} className="p-0 h-100" id="logo-nav"></img>
+            </div>
         </nav>
     )
 }

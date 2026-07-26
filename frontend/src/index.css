@@ -8,3 +8,20 @@ nav {
     height: 4rem;
     box-shadow: 0px 0px 5px 1px rgb(169, 168, 168);
 }
+
+
+#logo-nav {
+    width: 4rem;
+}
+
+#crypto-searchbar {
+    border: none;
+    box-shadow: 0px 3px 5px 1px rgb(169, 168, 168);
+    border-radius: 10px;
+}
+
+.asset-height {
+    height: 3rem;
+}
+
+
